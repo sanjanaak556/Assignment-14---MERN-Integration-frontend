@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* General Page Layout */
+
+body {
+    background: linear-gradient(135deg, #c0e0ff, #e1efff);
+    font-family: "Inter", sans-serif;
+}
+
+/* Form Container */
+form {
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+/* Hover + Focused look */
+form:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs & Select */
+input,
+select {
+    transition: all 0.25s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Buttons */
+button {
+    transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+button:hover {
+    transform: scale(1.02);
+}
+
+/* Headings & Links */
+h2 {
+    letter-spacing: 0.5px;
+}
+
+.text-blue-500 {
+    transition: color 0.25s ease;
+}
+
+.text-blue-500:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
